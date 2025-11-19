@@ -1,0 +1,255 @@
+.breathing {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.breathing-header {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+}
+
+.breathing-header h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  background: var(--gradient-cool);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.breathing-subtitle {
+  color: var(--gray-600);
+}
+
+.technique-selector {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.technique-selector h3 {
+  margin-bottom: 1.5rem;
+  color: var(--gray-900);
+}
+
+.technique-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.technique-card {
+  background: var(--gray-50);
+  border: 2px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.technique-card:hover {
+  border-color: var(--primary);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.technique-card.selected {
+  background: var(--gradient-cool);
+  color: white;
+  border-color: transparent;
+  box-shadow: var(--shadow-lg);
+}
+
+.technique-card h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+}
+
+.technique-card p {
+  font-size: 0.875rem;
+  margin-bottom: 0.75rem;
+  opacity: 0.8;
+}
+
+.technique-pattern {
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-family: monospace;
+}
+
+.breathing-exercise {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-xl);
+  padding: 3rem 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.exercise-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.breathing-circle-container {
+  width: 300px;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.breathing-circle {
+  border-radius: 50%;
+  background: var(--gradient-cool);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-xl);
+  position: relative;
+}
+
+.breathing-circle.inhale {
+  background: var(--gradient-success);
+}
+
+.breathing-circle.exhale {
+  background: var(--gradient-secondary);
+}
+
+.circle-content {
+  text-align: center;
+  color: white;
+  z-index: 1;
+}
+
+.phase-emoji {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.phase-text {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.countdown {
+  font-size: 3rem;
+  font-weight: 700;
+  font-family: monospace;
+}
+
+.exercise-info {
+  text-align: center;
+  width: 100%;
+}
+
+.cycle-counter {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--gray-700);
+  margin-bottom: 1rem;
+}
+
+.technique-info {
+  color: var(--gray-600);
+}
+
+.technique-info p {
+  margin: 0.25rem 0;
+}
+
+.exercise-controls {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.btn-start,
+.btn-stop {
+  padding: 1rem 3rem;
+  border: none;
+  border-radius: var(--radius-full);
+  font-size: 1.125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-start {
+  background: var(--gradient-success);
+  color: white;
+}
+
+.btn-start:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-xl);
+}
+
+.btn-stop {
+  background: var(--gradient-secondary);
+  color: white;
+}
+
+.btn-stop:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-xl);
+}
+
+.breathing-tips {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.breathing-tips h3 {
+  margin-bottom: 1rem;
+  color: var(--gray-900);
+}
+
+.breathing-tips ul {
+  list-style: none;
+  padding: 0;
+}
+
+.breathing-tips li {
+  padding: 0.75rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+  color: var(--gray-700);
+}
+
+.breathing-tips li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--success);
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .breathing-circle-container {
+    width: 250px;
+    height: 250px;
+  }
+  
+  .technique-cards {
+    grid-template-columns: 1fr;
+  }
+}
+

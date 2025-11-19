@@ -1,0 +1,12 @@
+phq9,gad7,sleep_hours,free_text,risk_score
+0,1,2,1,0,1,2,1,0,7.5,"Feeling okay today, just a bit tired.",25.5
+1,2,1,2,1,2,1,1,1,6.0,"Stressed about work deadlines, having trouble sleeping.",45.2
+2,2,2,2,2,2,2,2,2,5.5,"Feeling very anxious and depressed. Hard to focus.",78.3
+0,0,0,0,0,0,0,0,0,8.0,"Everything is great! Feeling positive.",12.1
+1,1,1,1,0,1,1,0,0,7.0,"Some worries but manageable.",32.4
+2,3,2,3,2,3,2,3,2,4.0,"Extremely anxious, can't sleep, feeling hopeless.",92.5
+1,1,0,1,1,0,1,0,1,6.5,"Moderate stress, some anxiety but coping.",38.7
+0,1,1,0,1,1,0,1,0,7.5,"Generally fine, occasional worries.",28.9
+3,3,3,3,3,3,3,3,3,3.0,"Severe depression and anxiety. Need help urgently.",98.2
+1,2,1,1,2,1,2,1,1,6.0,"Feeling overwhelmed but trying to stay positive.",42.6
+
